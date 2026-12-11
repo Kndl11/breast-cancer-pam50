@@ -44,3 +44,46 @@ The project was developed over three working sessions across two consecutive day
 - A fine-tuned Qwen3-0.6B explanatory assistant.
 - An integrated workflow connecting predictions with natural-language explanations.
 - Project documentation, testing results, and presentation materials.
+
+  ## Team members
+
+### Alisson Dariana Araya Duran
+
+![Alisson Dariana Araya Duran](images/alisson.jpg)
+
+- **Institution:** Instituto Tecnológico de Costa Rica (TEC)
+- **Email:** [a.araya.12@estudiantec.cr](mailto:a.araya.12@estudiantec.cr)
+- **WhatsApp:** +506 8681 3907
+
+### María Paz Ramírez Arias
+
+![María Paz Ramírez Arias](images/maria_paz.jpg)
+
+- **Institution:** Instituto Tecnológico de Costa Rica (TEC)
+- **Email:** [mariapaz18@estudiantec.cr](mailto:mariapaz18@estudiantec.cr)
+- **WhatsApp:** +506 8302 7878
+
+### Kendal Herrera Salazar
+
+![Kendal Herrera Salazar](images/kendal.jpg)
+
+- **Institution:** Instituto Tecnológico de Costa Rica (TEC)
+- **Email:** [kendalherrera11@hotmail.com](mailto:kendalherrera11@hotmail.com)
+- **WhatsApp:** +506 7105 3767
+
+### Fernando Monge Sánchez
+
+![Fernando Monge Sánchez](images/fernando.jpg)
+
+- **Institution:** Universidad Estatal a Distancia (UNED)
+- **Email:** [fernandoams.0205@gmail.com](mailto:fernandoams.0205@gmail.com)
+- **WhatsApp:** +506 7113 2887
+
+### Jeffry Ortiz Gamboa
+
+![Jeffry Ortiz Gamboa](images/jeffry.jpg)
+
+- **Institution:** CENIBiot-CeNAT
+- **Email:** [jeffry.ortiz@gmail.com](mailto:jeffry.ortiz@gmail.com)
+- **Institutional contact:** [tecnicolab_cenibiot@cenat.ac.cr](mailto:tecnicolab_cenibiot@cenat.ac.cr)
+- **WhatsApp:** +506 8449 5697
