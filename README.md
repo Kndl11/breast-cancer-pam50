@@ -10,4 +10,4 @@ This project has two parts. First, a classifier uses the expression of the 50 PA
 
 > **Note:** this is an educational project and does not replace medical advice. Results should always be discussed with a care team.
 
-![Project overview slide](images/pitch.png)
+![Project overview slide](breast-cancer-pam50/images/pitch.png)
