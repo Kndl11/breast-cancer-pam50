@@ -11,3 +11,36 @@ This project has two parts. First, a classifier uses the expression of the 50 PA
 > **Note:** this is an educational project and does not replace medical advice. Results should always be discussed with a care team.
 
 ![Project overview slide](images/Pitch.png)
+
+## Project plan and timeline
+
+The project was developed over three working sessions across two consecutive days.
+
+### Day 1 – Morning (Starting at 11:00 AM)
+**Project planning and initial development**
+- Defined the project's objectives, scope, and expected deliverables.
+- Reviewed the PAM50 dataset and identified the relevant gene expression features.
+- Established the classification approach and the four breast cancer subtypes.
+- Divided the project into its main components: data classification, medical knowledge preparation, and language model development.
+
+### Day 1 – Afternoon
+**Model development and integration**
+- Processed the dataset and prepared the features for classification.
+- Developed and evaluated the breast cancer subtype classifier.
+- Prepared the medical knowledge and educational information required by the language model.
+- Worked on fine-tuning Qwen3-0.6B to generate accessible explanations.
+- Connected the classifier's predictions with the language model.
+
+### Day 2 – Morning
+**Testing, refinement, and final deliverables**
+- Tested the complete workflow using patient IDs.
+- Reviewed classification predictions and confidence scores.
+- Evaluated the language model's explanations and its ability to handle follow-up questions.
+- Refined the documentation and project presentation.
+- Prepared the GitHub repository and final project deliverables.
+
+### Main deliverables
+- A breast cancer subtype classification model.
+- A fine-tuned Qwen3-0.6B explanatory assistant.
+- An integrated workflow connecting predictions with natural-language explanations.
+- Project documentation, testing results, and presentation materials.
