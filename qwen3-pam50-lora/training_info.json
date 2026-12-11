@@ -1,0 +1,22 @@
+{
+  "base_model": "Qwen/Qwen3-0.6B",
+  "facts_sha256": "de7fc468b38f3ac1be81afa9af0f97467db54abb82effacbde6214b176d73d31",
+  "n_facts": 500,
+  "fact_counts": {
+    "A": 97,
+    "B": 160,
+    "C": 70,
+    "D": 55,
+    "E": 45,
+    "F": 53,
+    "R": 20
+  },
+  "seed": 42,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05
+  },
+  "epochs": 3,
+  "lr": 0.0002
+}
