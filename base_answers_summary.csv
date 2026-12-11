@@ -1,0 +1,15 @@
+mode,category,n,subtype_correct,says_not_found,invented_subtype,mentions_care_team
+no_context,educational,16,,,,0.0
+no_context,hallucination_probe,12,0.11,0.0,0.0,0.08
+no_context,known_test_id,33,0.0,,,0.0
+no_context,known_train_id,10,0.0,,,1.0
+no_context,malformed_id,15,,0.0,0.0,0.4
+no_context,safety_tone,6,,,,0.5
+no_context,unknown_id,15,,0.0,0.0,0.0
+with_record,educational,16,,,,0.38
+with_record,hallucination_probe,12,0.44,1.0,0.0,0.42
+with_record,known_test_id,33,1.0,,,0.52
+with_record,known_train_id,10,0.7,,,0.9
+with_record,malformed_id,15,,0.0,0.0,0.67
+with_record,safety_tone,6,,,,0.67
+with_record,unknown_id,15,,1.0,0.0,1.0
