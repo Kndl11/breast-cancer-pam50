@@ -45,8 +45,8 @@ The project was developed over three working sessions across two consecutive day
 - An integrated workflow connecting predictions with natural-language explanations.
 - Project documentation, testing results, and presentation materials.
 
-  ## Hugging Face Website
-  https://huggingface.co/diriana/qwen3-pam50-lora
+## Hugging Face Website
+https://huggingface.co/diriana/qwen3-pam50-lora
 
   ## Team members
 
